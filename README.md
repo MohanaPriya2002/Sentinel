@@ -1,5 +1,7 @@
 # Sentinel
 
+[![Sentinel CI](https://github.com/MohanaPriya2002/Sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/MohanaPriya2002/Sentinel/actions/workflows/ci.yml)
+
 ### Real-Time Service Reliability & Incident Management Platform
 
 Sentinel is a full-stack service reliability monitoring platform designed to demonstrate automated health monitoring, incident lifecycle management, performance analytics and real-time operational visibility.
